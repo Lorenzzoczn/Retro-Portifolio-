@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorenzzo Paula | Full Stack Developer [8-BIT MODE]</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="intro-screen">
+        <div class="intro-content">
+            <div class="crt-effect"></div>
+            <div class="intro-text">
+                <h1 class="glitch-text pixel-text" data-text="LORENZZO-TECH">LORENZZO-TECH</h1>
+                <div class="loading-bar-container">
+                    <div class="loading-bar">
+                        <div class="loading-fill"></div>
+                    </div>
+                    <p class="loading-text pixel-text">INITIALIZE SYSTEM...</p>
+                </div>
+                <div class="system-info">
+                    <p class="pixel-text blink">/// LOADING DEVELOPER DATA</p>
+                    <p class="system-line">✓ FRONTEND MODULES.......... OK</p>
+                    <p class="system-line">✓ BACKEND SERVICES.......... OK</p>
+                    <p class="system-line">✓ DATABASE CONNECTION....... OK</p>
+                    <p class="system-line">✓ PORTFOLIO ASSETS.......... OK</p>
+                    <p class="system-line success">✓ SYSTEM READY!</p>
+                </div>
+                <div class="start-prompt">
+                    <p class="pixel-text blink-fast">PRESS ANY KEY OR CLICK TO START</p>
+                    <div class="button-hints">
+                        <span class="pixel-btn-hint">SPACE</span>
+                        <span class="pixel-btn-hint">ENTER</span>
+                        <span class="pixel-btn-hint">CLICK</span>
+                    </div>
+                </div>
+            </div>
+            <div class="retro-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Portfolio (Hidden Initially) -->
+    <div id="main-portfolio" class="main-portfolio hidden">
+        <!-- Scanlines Effect -->
+        <div class="scanlines"></div>
+        
+        <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-text">LORENZZO<span class="blink">_</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">[START]</a></li>
+                <li><a href="#about" class="nav-link">[ABOUT]</a></li>
+                <li><a href="#skills" class="nav-link">[SKILLS]</a></li>
+                <li><a href="#projects" class="nav-link">[PROJECTS]</a></li>
+                <li><a href="#contact" class="nav-link">[CONTACT]</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="pixel-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="terminal-window" data-aos="fade-up">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">LORENZZO.EXE</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="terminal-line">C:\PORTFOLIO> INITIALIZE_SYSTEM</p>
+                            <p class="terminal-line">LOADING DEVELOPER DATA...</p>
+                            <p class="terminal-line success">✓ SYSTEM READY</p>
+                            <p class="terminal-line">></p>
+                        </div>
+                    </div>
+                    
+                    <h1 class="hero-title pixel-text" data-aos="fade-up" data-aos-delay="200">
+                        LORENZZO PAULA
+                    </h1>
+                    <div class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+                        <span class="typing-text"></span>
+                    </div>
+                    <p class="hero-description" data-aos="fade-up" data-aos-delay="400">
+                        > Desenvolvedor Full Stack especializado em Java, React e Node.js<br>
+                        > Transição Direito → Tech | AgroTech Enthusiast<br>
+                        > Belo Horizonte, MG 🇧🇷
+                    </p>
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+                        <div class="stat-box">
+                            <span class="stat-icon">💾</span>
+                            <span class="stat-label">LEVEL</span>
+                            <span class="stat-value">JUNIOR++</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-icon">⚡</span>
+                            <span class="stat-label">XP</span>
+                            <span class="stat-value">2+ ANOS</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-icon">🎮</span>
+                            <span class="stat-label">PROJETOS</span>
+                            <span class="stat-value">10+</span>
+                        </div>
+                    </div>
+                    <div class="hero-cta" data-aos="fade-up" data-aos-delay="600">
+                        <a href="#projects" class="btn btn-primary pixel-btn">
+                            <span>▶ VER PROJETOS</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary pixel-btn">
+                            <span>✉ CONTATO</span>
+                        </a>
+                    </div>
+                    <div class="hero-social" data-aos="fade-up" data-aos-delay="700">
+                        <a href="https://www.linkedin.com/in/lorenzzo-paula-144i281a2" target="_blank" class="social-link pixel-btn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Lorenzzoczn" target="_blank" class="social-link pixel-btn">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:Lorenzzo321@gmail.com" class="social-link pixel-btn">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+5531984985959" class="social-link pixel-btn">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-delay="400">
+                    <div class="game-console">
+                        <div class="console-screen">
+                            <div class="screen-content">
+                                <div class="pixel-avatar">
+                                    <div class="avatar-line"></div>
+                                    <div class="avatar-line"></div>
+                                    <div class="avatar-line"></div>
+                                    <div class="avatar-line"></div>
+                                    <div class="avatar-line"></div>
+                                </div>
+                                <p class="screen-text">PLAYER 1</p>
+                                <p class="screen-text blink">READY!</p>
+                            </div>
+                        </div>
+                        <div class="console-buttons">
+                            <div class="d-pad">
+                                <div class="d-pad-btn up"></div>
+                                <div class="d-pad-btn right"></div>
+                                <div class="d-pad-btn down"></div>
+                                <div class="d-pad-btn left"></div>
+                            </div>
+                            <div class="action-buttons">
+                                <div class="action-btn btn-a">A</div>
+                                <div class="action-btn btn-b">B</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator pixel-text">
+            <span class="blink">▼ SCROLL ▼</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag pixel-text">[PLAYER INFO]</span>
+                <h2 class="section-title pixel-text">SOBRE MIM</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="info-box">
+                        <h3 class="pixel-text">// HISTÓRIA DO PERSONAGEM</h3>
+                        <p>
+                            Sou graduado em <span class="highlight">Direito</span> pela PUC Minas (2017-2021), 
+                            atualmente cursando <span class="highlight">Análise e Desenvolvimento de Sistemas</span> 
+                            (2025-2027) também na PUC Minas.
+                        </p>
+                        <p>
+                            Em 2024, fiz a transição do Direito para o Desenvolvimento de Software, 
+                            trazendo experiência em liderança de equipes e gestão de projetos.
+                        </p>
+                        <p>
+                            Atuo com <span class="highlight">Frontend (React)</span> e 
+                            <span class="highlight">Backend (Node.js / Java Spring)</span>, 
+                            com interesse especial em segurança e soluções para o agronegócio.
+                        </p>
+                    </div>
+                    
+                    <div class="timeline" data-aos="fade-up">
+                        <h3 class="pixel-text">// LINHA DO TEMPO</h3>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2025-2027</span>
+                            <span class="timeline-desc">Análise e Desenvolvimento de Sistemas - PUC Minas</span>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2024</span>
+                            <span class="timeline-desc">Transição Direito → Desenvolvimento de Software</span>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2019-2023</span>
+                            <span class="timeline-desc">Atuação em escritórios de advocacia e liderança</span>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-year">2017-2021</span>
+                            <span class="timeline-desc">Bacharel em Direito - PUC Minas</span>
+                        </div>
+                    </div>
+
+                    <div class="languages-box" data-aos="fade-up">
+                        <h3 class="pixel-text">// IDIOMAS</h3>
+                        <div class="language-bars">
+                            <div class="lang-item">
+                                <span>Português</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 100%"></div>
+                                </div>
+                                <span class="lang-level">NATIVO</span>
+                            </div>
+                            <div class="lang-item">
+                                <span>Inglês</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 75%"></div>
+                                </div>
+                                <span class="lang-level">FLUENTE</span>
+                            </div>
+                            <div class="lang-item">
+                                <span>Espanhol</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 50%"></div>
+                                </div>
+                                <span class="lang-level">INTERMEDIÁRIO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image" data-aos="fade-left">
+                    <div class="arcade-machine">
+                        <div class="arcade-screen">
+                            <div class="code-display">
+                                <pre class="pixel-text"><code>class Developer {
+  constructor() {
+    this.name = "Lorenzzo Paula";
+    this.role = "Full Stack Dev";
+    this.location = "BH, MG";
+    this.education = [
+      "Direito (2017-2021)",
+      "ADS (2025-2027)"
+    ];
+    this.interests = [
+      "AgroTech",
+      "Security",
+      "Backend APIs"
+    ];
+  }
+  
+  getStatus() {
+    return "READY TO CODE!";
+  }
+}</code></pre>
+                            </div>
+                        </div>
+                        <div class="arcade-controls">
+                            <div class="coin-slot">INSERT COIN</div>
+                            <div class="joystick"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag pixel-text">[POWER-UPS]</span>
+                <h2 class="section-title pixel-text">STACK & SKILLS</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-header">
+                        <span class="category-icon">🎮</span>
+                        <h3 class="pixel-text">FRONTEND</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-badge">JavaScript</div>
+                        <div class="skill-badge">TypeScript</div>
+                        <div class="skill-badge">React.js</div>
+                        <div class="skill-badge">HTML5</div>
+                        <div class="skill-badge">CSS3</div>
+                        <div class="skill-badge">Tailwind CSS</div>
+                        <div class="skill-badge">Chart.js</div>
+                    </div>
+                </div>
+                
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-header">
+                        <span class="category-icon">⚙️</span>
+                        <h3 class="pixel-text">BACKEND</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-badge">Node.js</div>
+                        <div class="skill-badge">Express.js</div>
+                        <div class="skill-badge">Java</div>
+                        <div class="skill-badge">Spring Boot</div>
+                        <div class="skill-badge">Python</div>
+                        <div class="skill-badge">FastAPI</div>
+                        <div class="skill-badge">REST APIs</div>
+                    </div>
+                </div>
+                
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-header">
+                        <span class="category-icon">💾</span>
+                        <h3 class="pixel-text">DATABASE</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-badge">MongoDB</div>
+                        <div class="skill-badge">PostgreSQL</div>
+                        <div class="skill-badge">MySQL</div>
+                        <div class="skill-badge">Prisma ORM</div>
+                        <div class="skill-badge">LocalStorage</div>
+                    </div>
+                </div>
+                
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+                    <div class="category-header">
+                        <span class="category-icon">🛠️</span>
+                        <h3 class="pixel-text">TOOLS & MORE</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-badge">Git/GitHub</div>
+                        <div class="skill-badge">Docker</div>
+                        <div class="skill-badge">JWT Auth</div>
+                        <div class="skill-badge">Bcrypt</div>
+                        <div class="skill-badge">Zod</div>
+                        <div class="skill-badge">Axios</div>
+                        <div class="skill-badge">Nodemailer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag pixel-text">[ACHIEVEMENTS]</span>
+                <h2 class="section-title pixel-text">PROJETOS EM DESTAQUE</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: Calculadora Financeira -->
+                <div class="project-card game-cartridge" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cartridge-label">
+                        <span class="cartridge-title pixel-text">CALCULADORA FINANCEIRA</span>
+                        <span class="cartridge-subtitle">HTML • CSS • JavaScript</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-icon">💰</div>
+                        <p class="project-description">
+                            Sistema de calculadora de gastos com categorização, 
+                            persistência de dados (LocalStorage) e interface responsiva. 
+                            Controle de lógica com manipulação do DOM e arrays/objetos.
+                        </p>
+                        <div class="project-features pixel-text">
+                            <span>✓ Categorização</span>
+                            <span>✓ LocalStorage</span>
+                            <span>✓ Responsivo</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn btn-small">
+                                <i class="fab fa-github"></i> CÓDIGO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Calculadora de Ração -->
+                <div class="project-card game-cartridge" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cartridge-label">
+                        <span class="cartridge-title pixel-text">CALCULADORA DE RAÇÃO</span>
+                        <span class="cartridge-subtitle">HTML • CSS • JS • Node.js • Chart.js</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-icon">🐄</div>
+                        <p class="project-description">
+                            App para pecuária que calcula dietas (energia, fibra, proteína), 
+                            gera PDF da dieta e mantém histórico no backend. 
+                            Visualização gráfica com Chart.js.
+                        </p>
+                        <div class="project-features pixel-text">
+                            <span>✓ Cálculo Nutricional</span>
+                            <span>✓ Geração PDF</span>
+                            <span>✓ Gráficos</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn btn-small">
+                                <i class="fab fa-github"></i> REPOSITÓRIO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Gestão de Animais -->
+                <div class="project-card game-cartridge" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cartridge-label">
+                        <span class="cartridge-title pixel-text">GESTÃO DE ANIMAIS</span>
+                        <span class="cartridge-subtitle">HTML • CSS • JavaScript</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-icon">🐮</div>
+                        <p class="project-description">
+                            Sistema para cadastro e gestão de vacas/bezerros com cálculo 
+                            automático de ração, geração de PDF e registro de vacinas. 
+                            Interface limpa com responsividade.
+                        </p>
+                        <div class="project-features pixel-text">
+                            <span>✓ CRUD Completo</span>
+                            <span>✓ PDF Export</span>
+                            <span>✓ Histórico</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn btn-small">
+                                <i class="fab fa-github"></i> CÓDIGO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Automação com IA -->
+                <div class="project-card game-cartridge" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cartridge-label">
+                        <span class="cartridge-title pixel-text">AUTOMAÇÃO COM IA</span>
+                        <span class="cartridge-subtitle">Python • Machine Learning • TensorFlow</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-icon">🤖</div>
+                        <p class="project-description">
+                            Implementação de modelos de IA (regressão, classificação, redes neurais) 
+                            usando scikit-learn, TensorFlow e PyTorch. Treinamento, validação 
+                            cruzada e ajuste de hiperparâmetros.
+                        </p>
+                        <div class="project-features pixel-text">
+                            <span>✓ ML Models</span>
+                            <span>✓ Training</span>
+                            <span>✓ API Deploy</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn btn-small">
+                                <i class="fab fa-github"></i> REPOSITÓRIO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Healthy Full Stack -->
+                <div class="project-card game-cartridge" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cartridge-label">
+                        <span class="cartridge-title pixel-text">HEALTHY - FULL STACK</span>
+                        <span class="cartridge-subtitle">React • Node.js • Prisma • JWT • PostgreSQL</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-icon">💧</div>
+                        <p class="project-description">
+                            App de hidratação com autenticação JWT, gerenciamento de usuários, 
+                            hábitos e wearables. API REST com recomendações personalizadas, 
+                            envio de e-mails automáticos e visualização de dados em tempo real.
+                        </p>
+                        <div class="project-features pixel-text">
+                            <span>✓ Auth JWT</span>
+                            <span>✓ API REST</span>
+                            <span>✓ Real-time</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn btn-small">
+                                <i class="fab fa-github"></i> REPOSITÓRIO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Analisador de URLs -->
+                <div class="project-card game-cartridge" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cartridge-label">
+                        <span class="cartridge-title pixel-text">ANALISADOR DE URLs</span>
+                        <span class="cartridge-subtitle">HTML • JavaScript • Node.js</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-icon">🔒</div>
+                        <p class="project-description">
+                            Ferramenta de segurança que classifica risco de URLs maliciosas 
+                            e exibe relatório detalhado. Projeto focado em aprendizado 
+                            de conceitos de cibersegurança.
+                        </p>
+                        <div class="project-features pixel-text">
+                            <span>✓ Security</span>
+                            <span>✓ Risk Analysis</span>
+                            <span>✓ Reports</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn btn-small">
+                                <i class="fab fa-github"></i> CÓDIGO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag pixel-text">[MULTIPLAYER]</span>
+                <h2 class="section-title pixel-text">VAMOS JOGAR JUNTOS?</h2>
+                <p class="section-description">
+                    Bora construir algo incrível? Aberto a vagas júnior, estágios e freelas!
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-card pixel-box">
+                        <div class="info-icon">📧</div>
+                        <h3 class="pixel-text">EMAIL</h3>
+                        <p>Lorenzzo321@gmail.com</p>
+                        <a href="mailto:Lorenzzo321@gmail.com" class="pixel-btn btn-small">ENVIAR EMAIL</a>
+                    </div>
+                    <div class="info-card pixel-box">
+                        <div class="info-icon">📱</div>
+                        <h3 class="pixel-text">TELEFONE</h3>
+                        <p>(31) 9 8498-5959</p>
+                        <a href="tel:+5531984985959" class="pixel-btn btn-small">LIGAR</a>
+                    </div>
+                    <div class="info-card pixel-box">
+                        <div class="info-icon">💼</div>
+                        <h3 class="pixel-text">LINKEDIN</h3>
+                        <p>lorenzzo-paula-144i281a2</p>
+                        <a href="https://www.linkedin.com/in/lorenzzo-paula-144i281a2" target="_blank" class="pixel-btn btn-small">CONECTAR</a>
+                    </div>
+                    <div class="info-card pixel-box">
+                        <div class="info-icon">🐙</div>
+                        <h3 class="pixel-text">GITHUB</h3>
+                        <p>Lorenzzoczn</p>
+                        <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn btn-small">VER REPOS</a>
+                    </div>
+                    <div class="info-card pixel-box">
+                        <div class="info-icon">🌐</div>
+                        <h3 class="pixel-text">PORTFÓLIO</h3>
+                        <p>lorenzzoczn.github.io</p>
+                        <a href="https://lorenzzoczn.github.io/Meu-site/" target="_blank" class="pixel-btn btn-small">VISITAR</a>
+                    </div>
+                </div>
+                
+                <form class="contact-form pixel-box" data-aos="fade-left">
+                    <h3 class="pixel-text form-title">// ENVIAR MENSAGEM</h3>
+                    <div class="form-group">
+                        <label class="pixel-text">NOME:</label>
+                        <input type="text" id="name" required class="pixel-input">
+                    </div>
+                    <div class="form-group">
+                        <label class="pixel-text">EMAIL:</label>
+                        <input type="email" id="email" required class="pixel-input">
+                    </div>
+                    <div class="form-group">
+                        <label class="pixel-text">ASSUNTO:</label>
+                        <input type="text" id="subject" required class="pixel-input">
+                    </div>
+                    <div class="form-group">
+                        <label class="pixel-text">MENSAGEM:</label>
+                        <textarea id="message" rows="5" required class="pixel-input"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary pixel-btn">
+                        <span>▶ ENVIAR MENSAGEM</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text pixel-text">
+                    <p>© 2024 LORENZZO PAULA • MADE WITH ❤️ AND ☕</p>
+                    <p class="blink">PRESS START TO CONTINUE...</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/lorenzzo-paula-144i281a2" target="_blank" class="pixel-btn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/Lorenzzoczn" target="_blank" class="pixel-btn">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:Lorenzzo321@gmail.com" class="pixel-btn">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+5531984985959" class="pixel-btn">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-credits pixel-text">
+                <p>INSPIRED BY 8-BIT & 16-BIT ERA • NES • GAME BOY • ARCADE</p>
+            </div>
+        </div>
+    </footer>
+
+    </div>
+    <!-- End Main Portfolio -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
